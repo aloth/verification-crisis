@@ -1,0 +1,28 @@
+{
+  "title": "Expert Survey on GenAI Disinformation: Survey Instrument",
+  "description": "Survey instrument and analysis code for the expert survey on generative AI disinformation threats, countermeasures, and reproducible provenance.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "mit-license",
+  "creators": [
+    {
+      "name": "Loth, Alexander",
+      "orcid": "0009-0003-9327-6865"
+    },
+    {
+      "name": "Kappes, Martin",
+      "orcid": "0000-0002-8768-8359"
+    },
+    {
+      "name": "Pahl, Marc-Oliver",
+      "orcid": "0000-0001-5241-3809"
+    }
+  ],
+  "keywords": [
+    "disinformation",
+    "generative-ai",
+    "expert-survey",
+    "survey-instrument",
+    "provenance"
+  ]
+}
